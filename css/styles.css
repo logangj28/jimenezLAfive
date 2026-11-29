@@ -1,0 +1,163 @@
+.instrument-serif-regular {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  color:white;
+}
+
+.instrument-serif-regular-italic {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  color:white;
+}
+
+h1{
+    font-size: 20px;
+}
+
+h2{
+    font-size: 16px;
+}
+
+p{
+    font-size:14px;
+}
+
+body{
+    background-color:rgb(255,211,157);
+}
+
+header{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:flex-start;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+.title{
+    background-color:rgb(63,63,63);
+    display:flex;
+    width:80%;
+    padding:20px;
+    justify-content:center;
+    align-items:center;
+    border-radius:6px;
+}
+
+.ghost{
+    display:flex;
+    flex-direction:column;
+    margin-top:20px;
+    align-self:center;
+    align-items:center;
+}
+
+#homeimg{
+    width:70%;
+    align-self:center;
+}
+
+.morph{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.navbar1{
+    background-color: rgb(255,211,157);
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+.linkbutton{
+    background-color:rgb(186,2,2);
+    align-self:flex-start;
+    width:150px;
+    padding:10px;
+    padding-left:120px;
+    padding-right:120px;
+    margin:10px;
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    color:white;
+    border-radius: 6px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+a{
+    text-decoration:none;
+}
+
+.linkbutton:hover, .linkbutton:focus{
+    background-color:white;
+    color:rgb(186,2,2);
+}
+
+.bodybox{
+    background-color: rgb(63,63,63);
+    color:white;
+    padding: 20px;
+    margin:30px;
+    width: 80%;
+    display:inline-block;
+    border-radius:6px;
+}
+
+.histimg{
+    width:100%;
+}
+
+.play{
+    display:flex;
+    width:100%;
+    justify-content:center;
+}
+
+#play{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+}
+
+.wallpaper{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background-image:url(../img/DRpoolwide.jpg);
+    height:680px;
+    width:100%;
+}
+
+@media (min-width:900px){
+    .morph{
+        display:grid;
+        grid-template-columns:60% 30%;
+        gap:20px;
+    }
+
+    .navbar1{
+        justify-content:space-around;
+        align-items:center;
+    }
+
+    .linkbutton{
+        width:150px;
+        padding:40px;
+    }
+
+    .bodybox{
+        width:50%;
+    }
+
+    .histimg{
+        width:30%;
+    }
+}
