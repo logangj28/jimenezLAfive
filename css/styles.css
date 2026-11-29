@@ -131,9 +131,60 @@ a{
     display:flex;
     flex-direction:column;
     justify-content:center;
+    align-items: center;
     background-image:url(../img/DRpoolwide.jpg);
     height:680px;
     width:100%;
+}
+
+.charactercard{
+    margin: 50px;
+    padding:20px;
+    background-color:rgb(63,63,63);
+    display:grid;
+    grid-template-columns: 35% 1fr;
+    gap:10px;
+}
+
+.ccqual{
+    grid-column:1/2;
+}
+
+.ccquan{
+    grid-column:2/3;
+}
+
+.cselectbutton{
+    background-color:rgb(186,2,2);
+    align-self:center;
+    margin:10px;
+    padding: 10px;
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    color:white;
+    border-radius: 6px;
+}
+
+.cselectbutton:hover, .cselectbutton:focus{
+    background-color:white;
+    color:rgb(186,2,2);
+}
+
+.charimg{
+    width:100%;
+}
+
+.selectionbox{
+    display:flex;
+    flex-direction:column;
+}
+
+.decisions{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
 }
 
 @media (min-width:900px){
@@ -159,5 +210,15 @@ a{
 
     .histimg{
         width:30%;
+    }
+
+    .selectionbox{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .charactercard{
+        display:flex;
+        flex-direction:column;
     }
 }
