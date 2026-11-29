@@ -141,8 +141,8 @@ a{
     margin: 50px;
     padding:20px;
     background-color:rgb(63,63,63);
-    display:grid;
-    grid-template-columns: 35% 1fr;
+    display:flex;
+    flex-direction:column;
     gap:10px;
 }
 
